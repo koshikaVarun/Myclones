@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WakeLock Alarm</string>
+    <string name="channel_alarm_name">Alarm Ringing</string>
+    <string name="channel_alarm_description">High-priority full-screen alerts for scheduled alarms.</string>
+    <string name="channel_wakeup_name">Wake-Up Check</string>
+    <string name="channel_wakeup_description">Follow-up confirmation after dismissing an alarm.</string>
+</resources>

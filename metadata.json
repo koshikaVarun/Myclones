@@ -1,0 +1,6 @@
+{
+  "name": "WakeLock Alarm",
+  "description": "Offline-first Alarmy-inspired alarm clock simulator with mandatory wake-up missions and complete native Android Kotlin Jetpack Compose source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
