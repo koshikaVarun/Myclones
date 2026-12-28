@@ -1,4 +1,4 @@
-# WakeLock Alarm (Native Android)
+# Wakey Alarm (Native Android)
 
 Ad-free, offline-only Android alarm clock built in Kotlin 2.0 + Jetpack Compose + Material 3 (single-activity, single-module architecture).
 
