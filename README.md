@@ -1,6 +1,5 @@
 # Wakey
-<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/03da6e32-ad8a-4124-b8dc-eb7a882a8b8e" />
-
+<img width="120" height="120" alt="Wakey Icon" src="https://github.com/user-attachments/assets/03da6e32-ad8a-4124-b8dc-eb7a882a8b8e" />
 
 **Wakey** is an ad-free, offline-first native Android alarm clock built with Kotlin and Jetpack Compose. Designed for heavy sleepers, it wakes up over the lock screen, survives device reboots, and requires completing a wake-up mission before you can silence the alarm.
 
